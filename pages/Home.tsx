@@ -64,7 +64,7 @@ const Home: React.FC<HomeProps> = ({ setTab, points, onEarnPoints, communityName
   };
 
   return (
-    <div className="bg-gray-50 min-h-screen pb-24 relative selection:bg-teal-100 font-sans">
+    <div className="bg-sky-50 min-h-screen pb-24 relative selection:bg-teal-100 font-sans">
       
       {/* Header - Clean & Integrated */}
       <div className="bg-white/90 backdrop-blur-xl pt-safe px-6 pb-3 sticky top-0 z-30 flex justify-between items-center shadow-[0_1px_10px_-2px_rgba(0,0,0,0.05)]">

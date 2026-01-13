@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import BottomNav from './components/BottomNav';
 import Home from './pages/Home';
 import Test from './pages/Test';
@@ -14,6 +14,10 @@ const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<Tab>(Tab.HOME);
   const [points, setPoints] = useState<number>(1280); // 全局积分状态
   const [communityName, setCommunityName] = useState<string>('碧桂园·凤凰城'); // 全局小区状态
+
+  useEffect(() => {
+    document.title = '我的AI健康助手';
+  }, []);
 
   const handleEarnPoints = (amount: number) => {
     setPoints(prev => prev + amount);
@@ -72,7 +76,7 @@ const App: React.FC = () => {
   const showBottomNav = [Tab.HOME, Tab.DISCOVERY, Tab.ME].includes(activeTab);
 
   return (
-    <div className="font-sans text-gray-900 bg-gray-50 min-h-screen">
+    <div className="font-sans text-gray-900 bg-sky-50 min-h-screen">
       {renderContent()}
       {showBottomNav && <BottomNav activeTab={activeTab} onTabChange={setActiveTab} />}
     </div>
