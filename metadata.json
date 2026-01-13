@@ -1,0 +1,8 @@
+{
+  "name": "BiXi (碧喜)",
+  "description": "碧桂园业主专属家庭健康顾问 - 全家碧喜，健康有底",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
